@@ -1,3 +1,5 @@
+Hieronder staan de resultaten van het klantenbezoek op 7 december:
+
 Samenvatting
 1. Ieder groepje vond het een leuk idee en snapte het concept ook
 2. Iedereen had moeite met de invulvragen, sommige begonnen provincies en hoofdsteden op te noemen [het voorbeeld Nederland hadden ze al gehad in groep 6, dus dat wisten ze niet meer zo goed]
