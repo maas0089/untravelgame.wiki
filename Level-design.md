@@ -1,6 +1,6 @@
 Een cruciaal gedeelte van een game zoals UNtRAVEL is een platform level dat net genoeg uitdaging biedt, terwijl het ook niet een nachtmerrie moet worden.
 Hier hebben we hard aan gewerkt. 
-Het design voor level 1 is ongewijzigd gebleven. Dit is vooral vanwege een gevoel van nostalgie, en het is een mooi en niet al te moeilijk introductielevel. 
+Het design voor level 1 is ongewijzigd gebleven. Dit is een klein beetje vanwege een gevoel van nostalgie, maar het is bovenal een mooi en niet al te moeilijk introductielevel. 
 ![level 1 design](https://github.com/maas0089/project-template/blob/sprint2b/wiki/level1.png)
 
 Het record voor dit eerste level staat op 6 seconden.
