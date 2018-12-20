@@ -1,6 +1,8 @@
 Op 20 december 2018, om <XX:XX>, hebben we Sprint 2 afgesloten met 100% van onze taken gedaan. 
 We hebben veel werk verzet, enkele voorbeelden hiervan zijn het toevoegen van praktische zwaartekracht, meer levels, meer quizzes, enkele bugfixes, grote stappen gemaakt richting het makkelijker toevoegen van meerdere levels en quizzes en veel Quality of Life verbeteringen.
 
+Screenshots van de levels zijn te vinden op de Wiki-pagina Level Design.
+
 Hieronder zijn de screenshots te zien van het begin en einde van deze sprint:
 ![screenshot begin sprint 2](https://github.com/maas0089/project-template/blob/sprint2b/wiki/screenshotBeginSprint2.png)
 
