@@ -1,1 +1,1 @@
-Welcome to the project-template wiki!
+Welkom op de home pagina van de UNtRAVEL wiki!
