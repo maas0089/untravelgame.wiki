@@ -3,6 +3,9 @@ Hier hebben we hard aan gewerkt.
 Het design voor level 1 is ongewijzigd gebleven. Dit is vooral vanwege een gevoel van nostalgie, en het is een mooi en niet al te moeilijk introductielevel. 
 ![level 1 design](https://github.com/maas0089/project-template/blob/sprint2b/wiki/level1.png)
 
+Het record voor dit eerste level staat op 6 seconden.
+![highscore level 1](https://github.com/maas0089/project-template/blob/master/wiki/screenshotHighestHighScore.png)
+
 Level 2, die voor het eerst gemaakt is op maandag 17 december als voorbereiding op de eerste demo, zag er eerst zo uit:
 ![level 2 old design](https://github.com/maas0089/project-template/blob/sprint2b/wiki/level2old.png)
 
