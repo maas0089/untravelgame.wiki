@@ -1,4 +1,4 @@
-Op 20 december 2018, om <XX:XX>, hebben we Sprint 2 afgesloten met 100% van onze taken gedaan. 
+Op 20 december 2018, om 12:39, hebben we Sprint 2 afgesloten met 100% van onze taken gedaan. 
 We hebben veel werk verzet, enkele voorbeelden hiervan zijn het toevoegen van praktische zwaartekracht, meer levels, meer quizzes, enkele bugfixes, grote stappen gemaakt richting het makkelijker toevoegen van meerdere levels en quizzes en veel Quality of Life verbeteringen.
 
 Screenshots van de levels zijn te vinden op de Wiki-pagina Level Design.
