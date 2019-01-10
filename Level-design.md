@@ -22,3 +22,12 @@ Deze drop is iets moeilijker gemaakt, en er is een 'stairway to heaven' toegevoe
 
 Met de toevoeging van Noord-Amerika en Europa moesten er ook nieuwe levels komen, en die zijn dus ook gemaakt. Over het algemeen kan gezegd worden dat de eerste twee Noord-Amerikaanse levels een hogere moeilijkheidsgraad hebben in vergelijking tot Europa en Nederland.
 Zo heeft level 1 verraderlijke spikes en level 2 heeft een klein gat waar de speler doorheen moet vallen in zijn of haar race naar de finish.
+
+Het eerste level van Noord-Amerika:
+![North America level 1](https://github.com/maas0089/project-template/blob/sprint3/wiki/usaLevel1.png)
+
+Het tweede level van Noord-Amerika:
+![North America level 2](https://github.com/maas0089/project-template/blob/sprint3/wiki/usaLevel2.png)
+
+Het derde level van Noord-Amerika: 
+![North America level 3](https://github.com/maas0089/project-template/blob/sprint3/wiki/usaLevel3.png)
