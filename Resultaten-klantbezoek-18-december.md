@@ -1,6 +1,6 @@
 Op 18 december zijn we teruggegaan naar de school om de eerste versie van onze game te laten zien.
 
-Van de docent hebben we alle topografie-opgraven gekregen die de leerlingen in groep 6, 7 en 8 krijgen.
+Van de docent hebben we alle topografie-opgaven gekregen die de leerlingen in groep 6, 7 en 8 krijgen.
 
 Algemene reacties:
 
