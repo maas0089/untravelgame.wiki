@@ -10,6 +10,6 @@ Hieronder zijn de screenshots te zien van het begin en einde van deze sprint:
 
 Het valt waarschijnlijk op dat we al aan het begin van de sprint een paar taken op 'Done' hadden staan. Dit is omdat een van onze teamleden een weekendse bevlieging had gekregen en veel dingen had toegevoegd die ons eerste concept nu op een echte game lieten lijken.
 
-Hierdoor liepen we dus wel ver voor met onze taken, en op advies van een van onze leraren hebben we meer issues toegevoegd, en dat hebben we dus ook gedaan.
+Hierdoor liepen we dus wel ver voor met onze taken, en op advies van een van onze leraren hebben we meer issues toegevoegd, en die hebben we dus ook allemaal af kunnen ronden.
 ***
 Uiteindelijk kunnen we heel erg trots zijn op ons resultaat deze sprint, waarin de verschillende skills van al onze teamleden goed van pas zijn gekomen.
