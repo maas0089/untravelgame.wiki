@@ -1,0 +1,1 @@
+Op 9 januari 2019 kwam onze doelgroep (groep 7 en 8 van een lokale basisschool) naar de HZ Middelburg toe om de games van alle 13 groepen te proberen.
